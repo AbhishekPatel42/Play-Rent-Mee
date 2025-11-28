@@ -1,0 +1,2 @@
+F:/Abhishek/Testing/me-main/Testing_me-main/android/app/.cxx/Debug/25y335u2/x86/CMakeFiles/edit_cache.dir
+F:/Abhishek/Testing/me-main/Testing_me-main/android/app/.cxx/Debug/25y335u2/x86/CMakeFiles/rebuild_cache.dir
